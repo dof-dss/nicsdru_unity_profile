@@ -42,6 +42,7 @@ install:
   - entity_browser_entity_form
   - entity_embed
   - entity_reference_revisions
+  - eu_cookie_compliance
   - facets
   - facets_pretty_paths
   - field
@@ -119,6 +120,7 @@ install:
   - twig_tweak
   - ultimate_cron
   - unity_common
+  - unity_eu_cookie_compliance
   - unity_frontpage
   - unity_image_styles
   - unity_internal_link_checker
