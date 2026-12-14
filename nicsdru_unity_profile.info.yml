@@ -18,14 +18,11 @@ install:
   - ckeditor5
   - ckeditor5_allowed_html
   - ckeditor5_premium_features
-  - ckeditor5_premium_features_fullscreen
-  - ckeditor5_premium_features_import_word
   - clientside_validation
   - clientside_validation_jquery
   - config
   - config_filter
   - content_lock
-  - content_lock_timeout
   - content_moderation
   - contextual
   - csp
@@ -55,8 +52,6 @@ install:
   - google_tag
   - handy_cache_tags
   - help
-  - history
-  - honeypot
   - http_cache_control
   - image
   - inline_entity_form
@@ -65,6 +60,7 @@ install:
   - layout_builder
   - layout_discovery
   - link
+  - link_field_autocomplete_filter
   - link_fix_absolute_urls
   - linkit
   - media
@@ -79,10 +75,6 @@ install:
   - metatag_twitter_cards
   - metatag_verification
   - metatag_views
-  - migrate
-  - migrate_drupal
-  - migrate_plus
-  - migrate_upgrade
   - moderation_sidebar
   - node
   - node_edit_protection
@@ -90,9 +82,12 @@ install:
   - options
   - origins_ckeditor_enhancements
   - origins_common
+  - origins_forms
+  - origins_internal_link_checker
   - origins_media
   - origins_metatag
   - origins_qa
+  - origins_search_views_routing
   - origins_toc
   - origins_unique_title
   - origins_workflow
@@ -100,6 +95,7 @@ install:
   - paragraphs
   - path
   - path_alias
+  - phpass
   - readonlymode
   - rdf
   - redirect
@@ -123,7 +119,6 @@ install:
   - unity_eu_cookie_compliance
   - unity_frontpage
   - unity_image_styles
-  - unity_internal_link_checker
   - user
   - views_custom_cache_tag
   - webform
