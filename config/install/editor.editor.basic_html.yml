@@ -5,6 +5,8 @@ dependencies:
     - filter.format.basic_html
   module:
     - ckeditor5
+_core:
+  default_config_hash: FqGLBwj4LTtounHZlDXBJDZXPh13zMD-dO6VNtAICdA
 format: basic_html
 editor: ckeditor5
 settings:
@@ -30,12 +32,12 @@ settings:
       - undo
       - redo
       - '|'
-      - importWord
       - specialCharacters
-      - fullScreen
+      - fullscreen
   plugins:
     ckeditor5_heading:
       enabled_headings:
+        - address
         - heading2
         - heading3
         - heading4
@@ -43,8 +45,9 @@ settings:
         - heading6
     ckeditor5_list:
       properties:
-        reversed: true
+        reversed: false
         startIndex: true
+        styles: false
       multiBlock: true
     ckeditor5_style:
       styles:
@@ -59,4 +62,5 @@ settings:
       linkit_profile: default
     media_media:
       allow_view_mode_override: true
-image_upload: {  }
+image_upload:
+  status: false
