@@ -5,8 +5,6 @@ dependencies:
     - filter.format.basic_html
   module:
     - ckeditor5
-_core:
-  default_config_hash: FqGLBwj4LTtounHZlDXBJDZXPh13zMD-dO6VNtAICdA
 format: basic_html
 editor: ckeditor5
 settings:

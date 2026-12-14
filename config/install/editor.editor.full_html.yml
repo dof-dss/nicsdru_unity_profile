@@ -5,8 +5,6 @@ dependencies:
     - filter.format.full_html
   module:
     - ckeditor5
-_core:
-  default_config_hash: Ndc_NVuoDFGhponuWhIbbOWEUbUOlxYLk0-wT3XfEKc
 format: full_html
 editor: ckeditor5
 settings:
